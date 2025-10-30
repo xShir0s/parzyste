@@ -1,0 +1,8 @@
+C:\Users\5m\Desktop\parzsyte\parzsyte\bin\Debug\parzsyte.exe.config
+C:\Users\5m\Desktop\parzsyte\parzsyte\bin\Debug\parzsyte.exe
+C:\Users\5m\Desktop\parzsyte\parzsyte\bin\Debug\parzsyte.pdb
+C:\Users\5m\Desktop\parzsyte\parzsyte\obj\Debug\parzsyte.csproj.AssemblyReference.cache
+C:\Users\5m\Desktop\parzsyte\parzsyte\obj\Debug\parzsyte.csproj.CoreCompileInputs.cache
+C:\Users\5m\Desktop\parzsyte\parzsyte\obj\Debug\parzsyte.exe
+C:\Users\5m\Desktop\parzsyte\parzsyte\obj\Debug\parzsyte.pdb
+C:\Users\5m\Desktop\parzsyte\parzsyte\obj\Debug\parzsyte.exe.config
